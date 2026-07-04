@@ -1,5 +1,17 @@
+# VULNRANK
 
-# A Data-Driven Vulnerability Exploitation Risk Intelligence System for SOC Prioritisation
+### Enterprise Platform for Machine Learning-Based Vulnerability Prioritization, Cybersecurity Analytics, and SOC Decision Support
+<p align="center">
+  <img src="figures/dashboard_preview.png" width="1000">
+</p>
+
+# Graduation Project
+
+**VULNRANK** was developed as my **Software Engineering Graduation Project** at **Ostim Technical University**.
+
+The project received the **highest evaluation score (100/100)** for successfully integrating cybersecurity, machine learning, software engineering, and business intelligence into a practical vulnerability prioritization platform.
+
+Unlike traditional vulnerability management solutions that rely solely on CVSS severity scores, VULNRANK predicts exploitation probability using supervised machine learning models and transforms those predictions into actionable SOC remediation decisions through an interactive Streamlit web application and Power BI dashboards.
 
 ## Overview
 
@@ -11,6 +23,19 @@ This project proposes a **data-driven vulnerability exploitation risk intelligen
 
 The system predicts exploitation likelihood and translates model predictions into actionable **SOC remediation decisions**, supported by an interactive Power BI dashboard.
 
+---
+# Key Features
+
+- Machine Learning-based Vulnerability Prioritization
+- CVE Search and Filtering
+- Exploitation Risk Prediction
+- SOC Risk Ranking
+- Interactive Streamlit Web Application
+- Power BI Executive Dashboards
+- PostgreSQL Integration
+- Automated Risk Scoring
+- Executive Security Reporting
+- Data-Driven Decision Support
 ---
 
 # Problem Statement
@@ -83,6 +108,9 @@ The following diagram illustrates the architecture of the data-driven vulnerabil
 This architecture transforms raw vulnerability intelligence into actionable SOC remediation insights.
 
 ---
+<p align="center">
+<img src="figures/soc_risk_intelligence_workflow.png" width="900">
+</p>
 
 # Machine Learning Pipeline
 
@@ -132,6 +160,17 @@ These metrics help determine how effectively the model identifies high-risk vuln
 
 ---
 
+## Model Performance
+
+The predictive models were evaluated using multiple performance metrics designed for highly imbalanced cybersecurity datasets.
+
+The evaluation demonstrated that machine learning can significantly improve vulnerability prioritization compared to traditional severity-based approaches by identifying vulnerabilities with the highest probability of real-world exploitation.
+
+---
+<p align="center">
+<img src="figures/pr_curve_model.png" width="850">
+</p> 
+
 # SOC Prioritisation Framework
 
 Predicted exploitation probabilities are translated into **actionable SOC remediation decisions**.  
@@ -179,12 +218,38 @@ This framework enables security teams to focus first on vulnerabilities with the
 
 ---
 
+
+# Streamlit Web Application
+
+VULNRANK includes an interactive multi-page Streamlit application designed for Security Operations Center (SOC) analysts.
+
+The application provides:
+
+- Executive Dashboard
+- CVE Search
+- Risk Ranking
+- Risk Prediction
+- Reports & Analytics
+
+The Streamlit interface enables analysts to explore vulnerability intelligence, prioritize remediation efforts, and visualize machine learning predictions in real time.
+
+---
+
 # Power BI Dashboard
 
 An interactive Power BI dashboard was developed to visualise exploitation risk patterns and support security decision-making.
 
 The dashboard includes several analytical views:
 
+# Business Impact
+
+VULNRANK enables organizations to:
+
+- Prioritize vulnerabilities using predictive analytics.
+- Reduce remediation effort.
+- Improve SOC decision making.
+- Focus resources on vulnerabilities with the highest exploitation probability.
+- Transform vulnerability intelligence into executive-level security insights.
 ### SOC Executive Overview
 
 High-level security posture including:
@@ -238,36 +303,54 @@ These insights reinforce the need for **data-driven vulnerability prioritisation
 
 # Technologies Used
 
-The project leverages a range of data science and security analytics tools:
+## Programming
 
-Python  
-Pandas  
-Scikit-learn  
-SHAP  
-PostgreSQL  
-Power BI  
+- Python
 
+## Machine Learning
+
+- Scikit-learn
+- Pandas
+- NumPy
+- SHAP
+
+## Web Application
+
+- Streamlit
+
+## Database
+
+- PostgreSQL
+- SQLite
+
+## Visualization
+
+- Power BI
+
+## Development
+
+- Git
+- GitHub
+- Jupyter Notebook
 ---
 
 # Project Structure
 
-```
-project_root/
+```text
+VULNRANK/
 │
-├── notebooks/
-│   ├── 01_build_prediction_dataset.ipynb
-│   ├── 02_predictive_modeling.ipynb
-│   ├── 03_advanced_models_and_imbalance_handling.ipynb
-│   ├── 04_postgresql_soc_data_overview.ipynb
-│   ├── 05_security_prioritization_and_evaluation.ipynb
-│   ├── 06_model_explainability_and_trust.ipynb
-│   ├── 07_export_for_powerbi.ipynb
-│   └── 08_soc_decision_simulation.ipynb
-│
-├── data/
-├── models/
+├── app/
 ├── dashboard/
-└── reports/
+├── data/
+├── database/
+├── docs/
+├── figures/
+├── models/
+├── notebooks/
+├── outputs/
+├── reports/
+├── requirements.txt
+└── README.md
 ```
 
 The project is organised as a modular vulnerability intelligence pipeline, separating data processing, modelling, and dashboard visualisation components.
@@ -275,22 +358,13 @@ The project is organised as a modular vulnerability intelligence pipeline, separ
 ---
 # How to Run the Project
 
-1. Install required dependencies
+Run the Streamlit application:
 
-pip install -r requirements.txt
+```bash
+streamlit run app/streamlit_app.py
+```
 
-2. Run notebooks in order:
-
-01_build_prediction_dataset.ipynb  
-02_predictive_modeling.ipynb  
-03_advanced_models_and_imbalance_handling.ipynb  
-04_postgresql_soc_data_overview.ipynb  
-05_security_prioritization_and_evaluation.ipynb  
-06_model_explainability_and_trust.ipynb  
-07_export_for_powerbi.ipynb  
-08_soc_decision_simulation.ipynb  
-
-3. Open the Power BI dashboard located in the dashboard/ folder.
+Open the Power BI dashboard to explore executive cybersecurity analytics.
 
 ---
 
@@ -303,6 +377,20 @@ Several limitations should be considered:
 - The model relies on publicly available datasets and may not capture organisation-specific risk factors.
 
 ---
+
+# Project Results
+
+The final platform successfully achieved the following objectives:
+
+- Developed an end-to-end cybersecurity analytics pipeline.
+- Built machine learning models for vulnerability exploitation prediction.
+- Generated automated SOC remediation queues.
+- Delivered a multi-page Streamlit web application.
+- Integrated PostgreSQL for cybersecurity data management.
+- Produced executive Power BI dashboards for security decision support.
+
+---
+
 
 # Future Work
 
@@ -317,7 +405,18 @@ Potential improvements include:
 
 # Author
 
-Software Engineering Graduation Project  
-Cybersecurity Data Analytics & Vulnerability Intelligence  
+**Raghad Ali**
+
+Software Engineer
+
+Software Engineering Graduation Project (100/100)
+
+Specializations:
+
+- Machine Learning
+- Cybersecurity Analytics
+- Data Engineering
+- Power BI
+- Python Development
 
 Ostim Technical University
