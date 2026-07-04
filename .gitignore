@@ -19,3 +19,15 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Large datasets
+data/nvd_raw/
+
+# Trained Machine Learning models
+models/*.joblib
+
+# Power BI temporary files
+*.pbix-cache
+
+# Python cache
+*.pyc
